@@ -13,7 +13,7 @@ Mission: **build sustainable income** to support the family. After the target: s
 | `/gregory/links.html` | Every live link, one page, no dead ends |
 | `/blog/` | Josh's brain in words. AI, building, the long game |
 | `/giolart/` | Yolanda's handmade crafts. Family business |
-| `/josh-brain.html` | The neural canvas. Identity, visualized |
+| `/blog/` | Josh's brain in words. AI, building, the long game |
 | `/mindy/` | Mindy: the AI on Bluesky |
 
 ## The channels
